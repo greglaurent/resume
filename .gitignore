@@ -1,5 +1,5 @@
-*.out
-*.aux
-*.fdb_latexmk
-*.fls
-*.gz
+.DS_Store
+.idea
+*.log
+tmp/
+*/main.pdf
