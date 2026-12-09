@@ -4,7 +4,7 @@
   name: content.name.first-initial-last,
   subtitle: content.subtitle,
   phone: content.phone.mobile-us,
-  email: content.email.business,
+  email: content.email.personal,
   location: content.location.city-state,
 )
 
