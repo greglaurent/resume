@@ -1,9 +1,34 @@
-#import "formats/us/apply.typ" as us
+#import "@local/press:0.1.0": document
 
-#let formats = (us: us)
-#let format = sys.inputs.at("format", default: "us")
-#let name = sys.inputs.at("file-name", default: "Gregory_Laurent")
-#let output = sys.inputs.at("output", default: "output")
+#import "./formatter.typ": make
+#import "./masthead.typ": render-masthead
+#import "./summary.typ": render-summary
+#import "./experience.typ": render-experience
+#import "./education.typ": render-education
+#import "./clearance.typ": render-clearance
 
-#set document(title: name)
-#(formats.at(format).apply)()
+#set std.document(title: "Gregory_Laurent")
+
+#document(
+  formatter: make,
+  config: (
+    theme: (bg: white),
+    fonts: (body: "Cascade EB Garamond", heading: "Cascade EB Garamond"),
+    base: 11.5pt,
+    leading: (min: 1.1, max: 1.3),
+    scale: "golden-ditonic",
+    page: (paper: "us-letter", margin: 0.75in),
+  ),
+  compose: l => {
+    render-masthead(l)
+    render-summary(l)
+    v(1.33em)
+    render-experience(l)
+    v(1.33em)
+    grid(
+      columns: (3fr, 2fr),
+      gutter: 1.5em,
+      render-education(l), render-clearance(l),
+    )
+  },
+)

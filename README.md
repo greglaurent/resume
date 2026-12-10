@@ -1,13 +1,19 @@
 # resume
 
-Personal resume, composed with Press and the live Cascade library.
+Personal resume, composed with Press and the live Cascade library, following the
+document layout used in `~/Documents/scribble`.
 
 Build with `just build`. Home Manager provides `@local/press:0.1.0` and
-`@local/cascade:0.0.0`. The font packages in
-`~/.config/nixos/modules/home/fonts.nix` provide Quattrocento Sans, Quattrocento,
-and Font Awesome 7. Run `nix-rbs` after changing that module to activate the fonts.
+`@local/cascade:0.0.0`, and the font packages in
+`~/.config/nixos/modules/home/fonts.nix` provide Font Awesome 7.
 
-`formats/us/apply.typ` selects fonts by family name through Cascade's `fonts` config,
-the same way as the other documents in `~/Documents/scribble`. It also controls
-composition, size, and page geometry. `formats/us/formatter.typ` extends the
-Press/Cascade formatter with resume-specific components and spacing.
+```text
+main.typ          configures Cascade and composes the sections
+formatter.typ     Press/Cascade formatter
+masthead.typ      renderers: arrangement and spacing, typography through l
+summary.typ
+experience.typ
+education.typ
+clearance.typ
+content/          the text each renderer imports
+```
