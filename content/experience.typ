@@ -28,7 +28,7 @@
               [*Platform Delivery:* Turned around a stalled, multiyear data platform project, leading the team to its first production deployment.],
               [*Platform Economics:* Cut total platform costs by 94%, saving approximately \$600K annually; tracked usage-based costs to guide packaging and protect margins.],
               [*Data Quality:* Improved data-quality reporting, cutting support person-hours by 40% for the same workload.],
-              [*Process Governance:* Partnered with the VP of Product to establish companywide product planning, estimation, and governance standards.],
+              [*Process Governance:* Partnered with the VP of Product to establish company-wide product planning, estimation, and governance standards.],
           ),
       ),
       (
@@ -75,7 +75,7 @@
 //• Platform Delivery: Turned around a stalled, multiyear data platform project, leading the team to its first production deployment.
 //• Platform Economics: Cut total platform costs by 94%, saving approximately $600K annually; tracked usage-based costs to guide packaging and protect margins.
 //• Data Quality: Improved data-quality reporting, cutting support person-hours by 40% for the same workload.
-//• Process Governance: Partnered with the VP of Product to establish companywide product planning, estimation, and governance standards.
+//• Process Governance: Partnered with the VP of Product to establish company-wide product planning, estimation, and governance standards.
 
 // Loomis
 //• Platform Modernization: Rearchitected the critical integration layer, achieving zero-downtime migration, zero-second cutover, and self-healing recovery.
