@@ -1,4 +1,4 @@
-#let holistic-approach = (
+#let content = (
   [Think systemically to answer why],
   [Situate problems as part of a greater whole],
   [Monitor feedback as the element of control],

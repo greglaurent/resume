@@ -3,9 +3,10 @@
 // Each position: role and dates across the top; company and location beside
 // an italic summary; then its achievements.
 #let render-experience(l) = {
+  v(1.33em)
   block(above: 0pt, below: 0.33em,
-    (l.heading-2)(leading: 1.1, weight: 700, smallcaps: true)[Experience])
-  for (index, entry) in content.enumerate() {
+    (l.heading-2)(leading: 1.1, weight: 700, smallcaps: true)[#content.title])
+  for (index, entry) in content.entries.enumerate() {
     if index > 0 { v(1em) }
     grid(
       columns: (1fr, 2fr),

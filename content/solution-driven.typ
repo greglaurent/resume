@@ -1,4 +1,4 @@
-#let solution-driven = (
+#let content = (
   [Drive products with a constancy of purpose],
   [Quality solutions are built, not inspected],
   [Focused, iterative improvements],

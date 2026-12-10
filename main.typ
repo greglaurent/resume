@@ -1,13 +1,12 @@
 #import "@local/press:0.1.0": document
 
 #import "./formatter.typ": make
+#import "./letter.typ": render-letter
 #import "./masthead.typ": render-masthead
 #import "./summary.typ": render-summary
 #import "./experience.typ": render-experience
 #import "./education.typ": render-education
 #import "./clearance.typ": render-clearance
-
-#set std.document(title: "Gregory_Laurent")
 
 #document(
   formatter: make,
@@ -20,11 +19,10 @@
     page: (paper: "us-letter", margin: 0.75in),
   ),
   compose: l => {
+    render-letter(l)
     render-masthead(l)
     render-summary(l)
-    v(1.33em)
     render-experience(l)
-    v(1.33em)
     grid(
       columns: (3fr, 2fr),
       gutter: 1.5em,
