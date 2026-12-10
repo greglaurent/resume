@@ -19,7 +19,7 @@
 
         [At Loomis, I built the integration layer of a platform validating \$1 billion in retail cash deposits daily, where financial data integrity was essential. I designed bit-perfect, fully recoverable synchronization between incompatible databases and led a zero-downtime modernization. My collaborative development with stakeholders on customer onboarding improvements raised support productivity over 60 percent without added staff.],
 
-        [Since 2023, my consulting practice has helped organizations with research and development, feasibility analysis, process improvement, and the practical adoption of automation and AI. I have not administered a university ERP system, but I expect to learn NSHE policy and your financial systems quickly. I bring a record of making complex platforms reliable with actionable data while aligning technical and business teams on shared outcomes. As a Reno resident, I would welcome the chance to bring that record to the university. Thank you for your consideration. I look forward to speaking with you.],
+        [Since 2023, my consulting practice has helped organizations with research and development, feasibility analysis, process improvement, and the practical adoption of automation and AI. I have not administered a university ERP system, but I expect to learn NSHE policy and your financial systems quickly. I bring a record of making complex platforms reliable with actionable data while aligning technical and business teams on shared outcomes. As a Reno resident, I welcome the chance to bring that record to the university. Thank you for your consideration. I look forward to speaking with you.],
 
         //[Thank you for your consideration. I look forward to speaking with you.],
   ),
